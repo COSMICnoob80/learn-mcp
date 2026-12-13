@@ -86,8 +86,17 @@ Put that URL on the first line of this file. Add it once as a custom connector i
 - No secrets are used in this step; `.dev.vars.example` only documents the shape.
 - `Node.js` compatibility is on by default for compatibility dates from 2026-08-04, so no
   `nodejs_compat` flag is set. The compatibility date is today's UTC date (2026-12-13).
-- Only `cf dev`, `npm test`, `npm run typecheck` and `npm run build` were run locally; no
-  deploy was performed.
+- `cf dev`, `npm test`, `npm run typecheck` and `npm run build` were run locally; `npm test`
+  passes (1 test) and the typecheck is clean.
+- **Deploy verified, account pending (13 Dec 2026).** `cf deploy --temporary-account` built the
+  bundle and served it publicly; the live endpoint answered `tools/list` (both tools, with their
+  schemas), `greet` ("Hello, Abdullah! Nice to meet you.") and `get_time`. The temporary account
+  expires 60 minutes after deploy, so its URL is *not* the graded URL: the URL below is still to
+  be filled in from a deploy on my own Cloudflare account.
+- The live handler is **stricter than the local dev server**: with `MCP-Protocol-Version:
+  2026-07-28` it rejects any request missing the `_meta` envelope (`-32602`), and it requires the
+  `Mcp-Method` header on `tools/list` (`-32020`). The curl example above is correct; a request
+  without `_meta` fails only against the deployed server.
 - Coding partner: Command Code (`command-code`), not Claude, because this machine has no paid
   Claude plan. The repo's workflow (a Claude project that never commits or pushes) was followed
   in substance: the agent wrote code and ran local commands, the human commits and pushes.
