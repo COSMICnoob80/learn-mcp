@@ -1,4 +1,4 @@
-Live /mcp URL: <fill in after deploy>
+Live /mcp URL: https://learn-mcp-step-01.cosmicnoob80.workers.dev/mcp
 
 # Step 01: Hello World: notes
 
@@ -93,6 +93,11 @@ Put that URL on the first line of this file. Add it once as a custom connector i
   schemas), `greet` ("Hello, Abdullah! Nice to meet you.") and `get_time`. The temporary account
   expires 60 minutes after deploy, so its URL is *not* the graded URL: the URL below is still to
   be filled in from a deploy on my own Cloudflare account.
+- **Deployed on my own Cloudflare account, 23 Dec 2026.** The account's workers.dev subdomain
+  was registered (`cosmicnoob80`), then `npm run deploy` shipped the Worker. Verified live:
+  `initialize` returned protocolVersion 2025-03-26 and serverInfo `learn-mcp-step-01`;
+  `tools/list` returned `greet` and `get_time` with their schemas; `tools/call` on `greet`
+  answered "Hello, Abdullah! Nice to meet you.". This is the graded URL.
 - The live handler is **stricter than the local dev server**: with `MCP-Protocol-Version:
   2026-07-28` it rejects any request missing the `_meta` envelope (`-32602`), and it requires the
   `Mcp-Method` header on `tools/list` (`-32020`). The curl example above is correct; a request
