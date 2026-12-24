@@ -106,10 +106,18 @@ Put that URL on the first line of this file. Add it once as a custom connector i
   Claude plan. The repo's workflow (a Claude project that never commits or pushes) was followed
   in substance: the agent wrote code and ran local commands, the human commits and pushes.
 
-## Deploy checklist still open
+## Submission state
 
-- [ ] `npx cf auth login` in a browser, then `npm run deploy`
-- [ ] Put the live `/mcp` URL on line 1 of this file
+- [x] `npx cf auth login` done, `npm run deploy` run on my own account (23 Dec 2026)
+- [x] Live `/mcp` URL on line 1 of this file
+- [x] Tag `step-01-done` pushed
 - [ ] Works in claude.ai or Claude Desktop, screenshot committed as `claude.png`
 - [ ] Works in ChatGPT (custom MCP server), screenshot committed as `chatgpt.png`
-- [ ] Tag `step-01-done`, push, then tick step 1 on the submission form
+- [ ] Reflection lines added in my own words
+- [ ] Submission form filled (fork URL, last step, live URL)
+
+## Reflection
+
+1. What I learned:
+2. What was hard, and how I got past it:
+3. What I will learn next, on my own:

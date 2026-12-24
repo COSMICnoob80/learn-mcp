@@ -1,21 +1,39 @@
 # learn-mcp — operating plan
 
-Last updated: Sunday 13 Dec 2026, 17:35 PKT.
+Last updated: Thursday 24 Dec 2026, 11:40 PKT.
 
 Deadline: **Sunday 17 Jan 2027, 11:59 PM PKT** (FDE Hackathon + bootcamp submission, same form).
-That is 35 days, 5 weeks.
+That is 24 days, 3 weeks and 3 days.
 
-## Where things stand (verified, not assumed)
+## The product in plain words
+
+You are building one thing: an assistant that lives inside Claude and ChatGPT and can answer
+questions about one company's sales.
+
+A sales rep opens Claude and types "what were my top products last month?". Claude asks your
+server. Your server looks up only that rep's company data in a database, and sends back the
+answer. If the rep is from another company, they see nothing of theirs.
+
+Each step adds one piece: first a server that answers at all, then notes, then sign-in,
+then a real database, then the guarantee that no company sees another's data, then search
+by meaning, then charts inside the chat.
+
+Stockroom is the practice client. Every step is the same product, one layer deeper.
+
+## Where things stand (verified 24 Dec 2026)
 
 | Item | State | Evidence |
 | --- | --- | --- |
-| Fork | `github.com/COSMICnoob80/learn-mcp` | `git remote -v` |
-| Sync with bootcamp | up to date with `upstream/main` (`d1bb6dc`) | merge `a370f65`, pushed |
-| Local clone | `~/learn-mcp` | yes |
-| Step 00 | committed, tagged `step-00-done`, pushed | tag on origin |
-| Step 01 code | built, tests pass, typecheck clean | `npm test` 1/1, `npm run typecheck` no errors |
-| Step 01 deploy | built and served over the public internet from a **temporary** Cloudflare account | `tools/list`, `greet`, `get_time` all answered |
-| Step 01 on **your** account | NOT done | needs your Cloudflare login |
+| Fork | `github.com/COSMICnoob80/learn-mcp`, public | GitHub API |
+| Sync with bootcamp | up to date (`87bc649`), synced today | pushed |
+| Step 00 | tagged `step-00-done` | tag on origin |
+| Step 01 code | tests pass, typecheck clean | `npm test` 1/1 |
+| Step 01 deploy | live on **your** Cloudflare account | https://learn-mcp-step-01.cosmicnoob80.workers.dev/mcp answers 200 |
+| Step 01 tag | `step-01-done` pushed | tag on origin |
+| Step 01 screenshots | **missing** (`claude.png`, `chatgpt.png`) | folder listing |
+| Step 01 reflection lines | **missing** | NOTES.md |
+| Step 02 | not started | folder has README only |
+| Submission form | not filled | no record |
 
 The temporary deploy proved the whole path works: build, upload, live MCP endpoint, both
 tools. It expires 60 minutes after deploy unless claimed. Its URL is not the graded URL.
