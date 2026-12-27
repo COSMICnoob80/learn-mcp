@@ -1,0 +1,4 @@
+# No secrets are required for step 01. This file documents the shape.
+# Copy to .dev.vars (git-ignored) if a later step needs local values.
+
+# EXAMPLE_VAR="not-a-real-secret"
