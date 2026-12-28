@@ -30,9 +30,11 @@ Stockroom is the practice client. Every step is the same product, one layer deep
 | Step 01 code | tests pass, typecheck clean | `npm test` 1/1 |
 | Step 01 deploy | live on **your** Cloudflare account | https://learn-mcp-step-01.cosmicnoob80.workers.dev/mcp answers 200 |
 | Step 01 tag | `step-01-done` pushed | tag on origin |
-| Step 01 screenshots | **missing** (`claude.png`, `chatgpt.png`) | folder listing |
-| Step 01 reflection lines | **missing** | NOTES.md |
-| Step 02 | not started | folder has README only |
+| Step 02 | code + tests (3/3) + live URL, tagged `step-02-done` | https://learn-mcp-step-02.cosmicnoob80.workers.dev/mcp |
+| Step 03 | code + tests (6/6) + live URL, tagged `step-03-done` | https://learn-mcp-step-03.cosmicnoob80.workers.dev/mcp |
+| Screenshots (steps 1-3) | **missing** (`claude.png`, `chatgpt.png`) | folder listing |
+| Reflection lines (steps 1-3) | **missing** | NOTES.md |
+| Step 04 (auth) | not started, needs a recorded defence | folder has README only |
 | Submission form | not filled | no record |
 
 The temporary deploy proved the whole path works: build, upload, live MCP endpoint, both
